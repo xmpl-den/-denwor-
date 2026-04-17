@@ -1,0 +1,1072 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+/* --- Base Navbar Style --- */
+.navbar {
+    position: fixed; /* Keeps the nav at the top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 4px ;
+    background: transparent; /* Transparent at the very top */
+    transition: all 0.5s ease-in-out; /* Smooth transition for the effect */
+}
+
+/* --- The Frosted Glass Class  --- */
+.navbar.scrolled {
+    padding: 8px ; /* Shrinks slightly on scroll */
+    background: rgba(255, 255, 255, 0.7); /* Semi-transparent white */
+    backdrop-filter: blur(5px); /* The frosted effect */
+    -webkit-backdrop-filter: blur(15px); /* Support for Safari */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Layout inside the container --- */
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+}
+ 
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #1e293b;
+    font-weight: 500;
+}
+
+/* --- Upload Button --- */
+.upload-btn {
+    background: #2563eb;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+/* Navbar */
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: right;
+  gap: 15px;
+  
+}
+
+.logo-icon {
+  font-size: 15px;
+}
+
+.logo-text {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f0cc9; /* Emerald green */
+}
+
+/* Menu */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  font-size: 15px;
+  color: #374151;
+  font-weight: 550;
+  transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+  color:#0f0cc9;
+}
+.photo-std{
+  display:flex;
+  align-items:left;
+}
+/* Button */
+.upload-btn {
+  background-color: #0f0cc9;
+  color: #ffffff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.upload-btn:hover {
+  background-color:#2563eb ;
+}
+
+:root {
+    --primary-blue: #2563eb; /* Modern Royal Blue */
+    --hover-blue: #1d4ed8;
+    --bg-light-blue: #f0f7ff;
+    --text-dark: #1e293b;
+    --glass-white: rgba(255, 255, 255, 0.7);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body { background-color: var(--bg-light-blue); color: var(--text-dark); }
+
+/* --- Navbar Glass Effect --- */
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+#navbar.scrolled {
+    background: var(--glass-white);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 15px 8%;
+}
+
+.nav-btn {
+    background: var(--primary-blue);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* --- Hero Section Layout --- */
+.hero {
+    display: flex;
+    padding: 140px 8% 80px;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-left { flex: 1.2; }
+.hero-right { flex: 1; display: flex; justify-content: flex-end; }
+
+h1 { font-size: 3.5rem; line-height: 1.1; margin: 20px 0; }
+.blue-text { color: var(--primary-blue); }
+
+.badge {
+    background: #dbeafe;
+    color: var(--primary-blue);
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+/* --- Search Bar  --- */
+
+.search-container {
+
+    background: white;
+
+    padding: 8px 8px 8px 20px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+
+    margin: 30px 0;
+
+}
+
+
+
+.search-container input {
+
+    border: none;
+
+    outline: none;
+
+    flex: 1;
+
+    font-size: 1rem;
+
+}
+
+
+
+.search-btn {
+
+    background: var(--primary-blue);
+
+    color: white;
+
+    border-radius: 40px;
+
+    padding: 12px 30px;
+
+    border: none;
+
+    cursor: pointer;
+
+}
+
+
+
+/* --- Stats Row --- */
+
+.stats-row { display: flex; gap: 40px; }
+
+.stat-item strong { font-size: 1.5rem; display: block; color: var(--text-dark); }
+
+.stat-item p { color: #64748b; font-size: 0.9rem; }
+
+
+
+/* --- Image and Floating Card --- */
+
+.image-wrapper { position: relative; width: 100%; max-width: 500px; }
+
+.image-wrapper img { 
+
+    width: 100%; 
+
+    border-radius: 30px; 
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1); 
+
+}
+
+
+
+.floating-card {
+
+    position: absolute;
+
+    bottom: -20px;
+
+    left: -20px;
+
+    background: white;
+
+    padding: 15px 25px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+
+}
+
+.news-section {
+    padding: 20px 8%;
+    background: #ffffff;
+}
+
+/* The horizontal bar container */
+.news-ultra-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #f8fafc;
+    padding: 8px 12px;
+    border-radius: 100px; /* Pill shape */
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+/* Status Badge with a pulse effect */
+.status-indicator {
+    background: #22c55e;
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    padding: 4px 12px;
+    border-radius: 50px;
+    white-space: nowrap;
+}
+
+.header-main-group h2 {
+    font-size: 1.1rem;
+    color: #0f172a;
+    margin: 0;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Integrated Ticker Box */
+.ticker-box {
+    flex-grow: 3; /* Increased from 1 to 3 to take up much more length */
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    height: 28px;
+    border-left: 2px solid #e2e8f0;
+    padding-left: 15px;
+}
+
+.ticker-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: #ef4444;
+    text-transform: uppercase;
+    margin-right: 15px;
+    white-space: nowrap;
+}
+
+/* Smooth CSS Animation (Better than Marquee) */
+.ticker-content {
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    width: 100%;
+}
+
+.scrolling-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: scroll-text 25s linear infinite;
+    font-size: 0.9rem;
+    color: #475569;
+    margin: 0;
+}
+
+@keyframes scroll-text {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+/* Ultra Slim View All */
+.slim-view-btn {
+    background: transparent;
+    border: none;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding-right: 10px;
+    white-space: nowrap;
+    transition: transform 0.2s;
+}
+
+.slim-view-btn:hover {
+    transform: translateX(3px);
+}
+/* --- The Grid --- */
+
+.news-grid {
+    display: none; /* Hide by default */
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); /* Reduced min-width from 300px to 240px */
+    gap: 20px; /* Reduced gap for smaller look */
+    margin-top: 25px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+.news-grid.active {
+    display: grid;
+    opacity: 1;
+}
+
+
+
+/* --- The Cards --- */
+
+.news-card {
+    background: white;
+    border-radius: 15px; /* Smaller radius */
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+
+.news-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+
+}
+
+
+
+.card-image {
+    position: relative;
+    height: 160px; /* Reduced from 200px */
+}
+
+
+
+.card-image img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+
+/* --- Badges --- */
+
+.category-badge {
+
+    position: absolute;
+
+    top: 15px;
+
+    left: 15px;
+
+    padding:  12px;
+
+    border-radius: 6px;
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    color: white;
+
+}
+
+
+
+.events { background: #3b82f6; }       /* Blue */
+
+.resources { background: #10b981; }    /* Green */
+
+.announcements { background: #f59e0b; } /* Orange */
+
+
+
+.card-body {
+    padding: 10px; /* Reduced padding from 25px */
+}
+
+
+
+.card-meta {
+
+    font-size: 0.85rem;
+
+    color: #64748b;
+
+    margin-bottom: 12px;
+
+}
+
+
+
+.card-body h3 {
+    font-size: 1.1rem; /* Smaller title */
+    margin-bottom: 8px;
+}
+
+
+
+.card-body p {
+    font-size: 0.85rem; /* Smaller text */
+    margin-bottom: 12px;
+}
+
+
+
+.read-more {
+
+    text-decoration: none;
+
+    color: #2563eb;
+
+    font-weight: 700;
+
+    font-size: 0.9rem;
+
+}
+
+/* third page css */
+
+:root {
+
+    --blue-primary: #2563eb;
+
+    --bg-light: #f8fafc;
+
+    --text-dark: #1e293b;
+
+    --text-gray: #64748b;
+
+}
+
+
+
+.notes-library {
+
+    padding: 60px 8%;
+
+    background: var(--bg-light);
+
+}
+
+
+
+.library-header {
+
+    text-align: center;
+
+    margin-bottom: 40px;
+
+}
+
+:root {
+
+    --primary-blue: #2563eb;
+
+    --bg-color: #f8fafc;
+
+    --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+
+    --hover-shadow: 0 20px 35px -10px rgba(37, 99, 235, 0.2);
+
+}
+
+
+
+.notes-library {
+
+    padding: 80px 10%;
+
+    background-color: var(--bg-color);
+
+    font-family: 'Inter', sans-serif;
+
+}
+
+
+
+.library-header {
+
+    text-align: center;
+
+    margin-bottom: 50px;
+
+}
+
+
+
+.library-header h1 { font-size: 2.5rem; color: #1e293b; margin-bottom: 10px; }
+
+.library-header p { color: #64748b; font-size: 1.1rem; }
+
+/* --- Filter Buttons --- */
+
+.class-filter-row {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 50px;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+.radio-label input {
+
+    display: none; /* Hide the default circle */
+
+}
+
+
+
+.radio-label span {
+
+    justify-content: center;
+
+    padding: 5px 15px;
+
+    border: 2px solid #e0e0e0;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    font-weight: 500;
+
+}
+
+
+
+/* Change style when the hidden radio is checked */
+
+.radio-label input:checked + span {
+
+    background-color: #2563eb; /* Matches your Blue */
+
+    color: white;
+
+    border-color: #2563eb;
+
+}
+
+/* --- THE GRID SYSTEM --- */
+
+.notes-grid {
+
+    display: grid;
+
+    /* Exactly 3 columns of equal size */
+
+    grid-template-columns: repeat(3, 1fr); 
+
+    gap: 30px;
+
+}
+
+
+
+/* --- CARD STYLING --- */
+
+.note-card {
+
+    background: #ffffff;
+
+    padding: 24px;
+
+    border-radius: 20px;
+
+    border: 1px solid #e2e8f0;
+
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+
+
+/* --- HOVER EFFECT --- */
+
+.note-card:hover {
+
+    transform: translateY(-12px); /* Lifts the card up */
+
+    box-shadow: var(--hover-shadow);
+
+    border-color: var(--primary-blue);
+
+}
+
+
+
+.card-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+.subject-tag {
+
+    display: flex;
+
+    gap: 12px;
+
+    align-items: center;
+
+}
+
+
+
+.icon {
+
+    background: #eff6ff;
+
+    padding: 10px;
+
+    border-radius: 12px;
+
+    font-size: 1.3rem;
+
+}
+
+
+
+.subject-text strong { display: block; font-size: 1rem; color: #1e293b; }
+
+.subject-text p { font-size: 0.8rem; color: #64748b; }
+
+.rating { font-weight: 700; color: #1e293b; font-size: 0.9rem; }
+
+
+
+.note-card h3 {
+
+    font-size: 1.2rem;
+
+    color: #1e293b;
+
+    margin: 15px 0 8px;
+
+    line-height: 1.4;
+
+}
+
+
+
+.author { font-size: 0.9rem; color: #64748b; margin-bottom: 20px; flex-grow: 1; }
+
+
+
+.card-meta {
+
+    display: flex;
+
+    gap: 15px;
+
+    font-size: 0.85rem;
+
+    color: #94a3b8;
+
+    margin-bottom: 20px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #f1f5f9;
+
+}
+
+
+
+/* --- BUTTONS --- */
+
+.card-actions { display: flex; gap: 10px; }
+
+
+
+.download-btn {
+
+    flex: 1;
+
+    background: var(--primary-blue);
+
+    color: white;
+
+    border: none;
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+
+.download-btn:hover { background: #1d4ed8; }
+
+
+
+.preview-btn {
+
+    padding: 0 15px;
+
+    background: white;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+
+.preview-btn:hover { background: #f8fafc; border-color: #cbd5e1; }
+
+
+
+/* Responsive adjustments */
+
+@media (max-width: 1100px) { .notes-grid { grid-template-columns: repeat(2, 1fr); } }
+
+@media (max-width: 700px) { .notes-grid { grid-template-columns: 1fr; } }
+
+/* css for class 11 and 12 */
+
+.class-filter-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-bottom: 40px;
+
+}
+
+
+
+.radio-label input {
+
+    display: none; /* Hide the default circle */
+
+}
+
+
+
+.radio-label span {
+
+    padding: 8px 20px;
+
+    border: 2px solid #e0e0e0;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    font-weight: 500;
+
+}
+
+
+
+/* Change style when the hidden radio is checked */
+
+.radio-label input:checked + span {
+
+    background-color: #2563eb; /* Matches your Blue */
+
+    color: white;
+
+    border-color: #2563eb;
+
+}
+
+/* load more btn */
+
+.load-btn {
+
+    margin: 30px;
+
+    padding: 12px 25px;
+
+    background: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 13px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    text-align: center;
+
+    display: block;
+
+    margin: auto;
+
+}
+
+
+
+.load-btn:hover {
+
+    background: #5875b4;
+
+}
+
+@keyframes fadeIn {
+
+    from { 
+
+        opacity: 0; 
+
+        transform: translateY(15px); 
+
+    }
+
+    to { 
+
+        opacity: 1; 
+
+        transform: translateY(0); 
+
+    }
+
+}
+
+
+
+/* Ensure cards don't jump when appearing */
+
+.note-card {
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+}
+
+/* Change color when in "Show Less" mode */
+
+.load-btn.show-less {
+
+    background: #64748b; /* Grayer tone */
+
+}
+
+
+
+.load-btn.show-less:hover {
+
+    background: #475569;
+
+}
+html {
+    /* This creates the smooth sliding effect */
+    scroll-behavior: smooth;
+}
+
+section {
+    /* Optional: Adds space at the top so the heading 
+       isn't hidden behind a fixed header */
+    scroll-margin-top: 80px; 
+}
+.news-header {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.news-top-row {
+    display: flex;
+    justify-content: space-between; /* Pushes button to the right */
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header-text h2 {
+    margin: 0;
+    color: #333;
+    font-size: 2rem;
+}
+
+.view-all-btn {
+    background-color: #0046ad; /* Matching the college blue */
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.view-all-btn:hover {
+    background-color: #003580;
+}
+
+/* Marquee Styling */
+.marquee-wrapper {
+    display: none; /* Hidden by default */
+    background: #fff;
+    border-left: 5px solid #0046ad;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.ticker-label {
+    background: #d9534f;
+    color: white;
+    padding: 2px 10px;
+    margin-right: 15px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+marquee {
+    font-size: 1.1rem;
+    color: #444;
+}

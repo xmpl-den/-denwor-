@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Assignment Library | White House</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assign.css">
+</head>
+<body>
+
+    <main class="container">
+        <section class="hero-section">
+            <span class="sub-heading">Academic Resources</span>
+            <h1>Assignment Library</h1>
+            <p>High-quality, exam-focused study materials provided by White House Int'l College.</p>
+        </section>
+
+        <div class="search-engine-wrapper">
+            <div class="search-box">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search by subject (e.g., 'Physics')...">
+            </div>
+        </div>
+
+        <div class="resource-grid" id="resourceGrid">
+            
+            <div class="q-card" data-grade="11" data-subject="Mathematics">
+                <div class="q-header">
+                    <span class="year-badge">Grade 11</span>
+                    <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+                </div>
+                <h3 class="q-title">Mathematics</h3>
+                <p class="description">Complete NEB model set solutions and practice questions.</p>
+                <div class="q-meta">
+                    <span><i class="fas fa-file-pdf"></i> PDF Format</span>
+                    <span><i class="fas fa-eye"></i> 1.2k Views</span>
+                </div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card" data-grade="11" data-subject="Physics">
+                <div class="q-header">
+                    <span class="year-badge">Grade 11</span>
+                    <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+                </div>
+                <h3 class="q-title">Physics</h3>
+                <p class="description">Mechanics, Heat, and Optics specialized assignment sets.</p>
+                <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 950 Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card" data-grade="11" data-subject="Chemistry">
+                <div class="q-header"><span class="year-badge">Grade 11</span><span class="rating"><i class="fas fa-star"></i> 4.7</span></div>
+                <h3 class="q-title">Chemistry</h3>
+                <p class="description">Physical and Organic Chemistry practice sheets.</p>
+                <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 820 Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card" data-grade="11" data-subject="English">
+                <div class="q-header"><span class="year-badge">Grade 11</span><span class="rating"><i class="fas fa-star"></i> 4.5</span></div>
+                <h3 class="q-title">English</h3>
+                <p class="description">Grammar sets and literature summary assignments.</p>
+                <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 1.5k Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card" data-grade="11" data-subject="Nepali">
+                <div class="q-header"><span class="year-badge">Grade 11</span><span class="rating"><i class="fas fa-star"></i> 4.6</span></div>
+                <h3 class="q-title">Nepali</h3>
+                <p class="description">New curriculum Nepali notes and model questions.</p>
+                <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 600 Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card" data-grade="11" data-subject="Computer">
+                <div class="q-header"><span class="year-badge">Grade 11</span><span class="rating"><i class="fas fa-star"></i> 4.8</span></div>
+                <h3 class="q-title">Computer Science</h3>
+                <p class="description">Programming and Theory assignment sets.</p>
+                <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 1.1k Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card grade-12 hidden" data-grade="12" data-subject="Mathematics">
+                <div class="q-header"><span class="year-badge badge-12">Grade 12</span><span class="rating"><i class="fas fa-star"></i> 5.0</span></div>
+                <h3 class="q-title">Mathematics</h3>
+                <p class="description">Advanced Calculus and Vector model sets.</p>
+                <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 600 Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card grade-12 hidden" data-grade="12" data-subject="Physics">
+                <div class="q-header"><span class="year-badge badge-12">Grade 12</span><span class="rating"><i class="fas fa-star"></i> 4.9</span></div>
+                <h3 class="q-title">Physics</h3>
+                <p class="description">Electricity and Magnetism intensive assignments.</p>
+                 <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 1.1k Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card grade-12 hidden" data-grade="12" data-subject="Chemistry">
+                <div class="q-header"><span class="year-badge badge-12">Grade 12</span><span class="rating"><i class="fas fa-star"></i> 4.8</span></div>
+                <h3 class="q-title">Chemistry</h3>
+                <p class="description">Applied Chemistry and Volumetric Analysis sets.</p>
+                <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 1.1k Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card grade-12 hidden" data-grade="12" data-subject="English">
+                <div class="q-header"><span class="year-badge badge-12">Grade 12</span><span class="rating"><i class="fas fa-star"></i> 4.7</span></div>
+                <h3 class="q-title">English</h3>
+                <p class="description">Heritage of Words and critical analysis papers.</p>
+                 <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 1.1k Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card grade-12 hidden" data-grade="12" data-subject="Nepali">
+                <div class="q-header"><span class="year-badge badge-12">Grade 12</span><span class="rating"><i class="fas fa-star"></i> 4.5</span></div>
+                <h3 class="q-title">Nepali</h3>
+                <p class="description">Comprehensive Nepali grammar and creative writing.</p>
+                 <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 1.1k Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+
+            <div class="q-card grade-12 hidden" data-grade="12" data-subject="Computer">
+                <div class="q-header"><span class="year-badge badge-12">Grade 12</span><span class="rating"><i class="fas fa-star"></i> 4.9</span></div>
+                <h3 class="q-title">Computer Science</h3>
+                <p class="description">Database, Networking, and Programming sets.</p>
+                <div class="q-meta"><span><i class="fas fa-file-pdf"></i> PDF</span><span><i class="fas fa-eye"></i> 1.1k Views</span></div>
+                <a href="#" class="q-download-btn"><i class="fas fa-download"></i> Download Paper</a>
+            </div>
+        </div>
+
+        <div class="load-btn-container">
+            <button id="loadMoreBtn" class="load-btn">
+                <span>Show Grade 12 Assignments</span>
+                <i class="fas fa-chevron-down"></i>
+            </button>
+        </div>
+    </main>
+    <script src="assign.js"></script>
+</body>
+</html>
